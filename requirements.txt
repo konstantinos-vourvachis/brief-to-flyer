@@ -1,0 +1,7 @@
+reportlab>=4.0
+jsonschema>=4.18
+pypdf>=4.0
+pdfminer.six>=20231228
+pypdfium2>=4.0
+Pillow>=10.0
+pytest>=8.0

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "page": {
+    "size": "A5",
+    "orientation": "portrait"
+  },
+  "template": "band",
+  "theme": {
+    "primary": "#12594a",
+    "accent": "#f2b134",
+    "ink": "#16202a"
+  },
+  "layout": {
+    "title_size_pt": null
+  },
+  "event": {
+    "title": "Repair Café",
+    "date": "Saturday 12 June",
+    "start_time": "10:00",
+    "end_time": "14:00",
+    "venue": null,
+    "address": null,
+    "city": "Rotterdam",
+    "price": "Free entry",
+    "contact": null,
+    "details": [
+      "Bring one broken household item."
+    ]
+  },
+  "source": {
+    "brief": "Make an A5 flyer for a Rotterdam repair café, Saturday 12 June, 10:00–14:00, free entry. Bring one broken household item.",
+    "ignored": [
+      {
+        "text": "Make an A5 flyer for a",
+        "reason": "instruction"
+      }
+    ]
+  }
+}

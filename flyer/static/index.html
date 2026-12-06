@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief to Flyer</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><h1>Brief to Flyer</h1><span id="engine" class="pill"></span></header>
+<main>
+  <section class="col">
+    <h2>1 · Brief</h2>
+    <textarea id="brief" rows="4" maxlength="5000" placeholder="Describe the event in a sentence or two."></textarea>
+    <div class="row">
+      <button id="generate" class="primary">Generate flyer</button>
+      <button id="sample">Load offline sample</button>
+      <label class="inline"><input type="checkbox" id="use-llm"> use LLM <small id="llm-note"></small></label>
+    </div>
+    <div id="notes" class="notes" aria-live="polite"></div>
+
+    <div id="questions" class="questions" hidden aria-live="polite"></div>
+
+    <h2>2 · Follow-up</h2>
+    <div class="row">
+      <input id="followup" type="text" maxlength="500" placeholder='e.g. Change the start time to 11:00'>
+      <button id="apply">Apply</button>
+    </div>
+    <div id="followup-msg" class="notes" aria-live="polite"></div>
+
+    <h2>3 · Edit fields</h2>
+    <form id="fields" autocomplete="off" onsubmit="return false"></form>
+  </section>
+
+  <section class="col">
+    <h2>Preview <small>(red dashed = does not fit)</small></h2>
+    <div id="changes" class="changes" hidden></div>
+    <img id="preview" alt="Flyer preview" width="420">
+    <div id="issues" class="issues" aria-live="polite"></div>
+    <div class="row">
+      <button id="export" class="primary" disabled>Download PDF</button>
+      <span id="export-note" class="muted"></span>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
